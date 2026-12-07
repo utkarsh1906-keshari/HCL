@@ -1,0 +1,15 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment & credentials (never commit secrets)
+.env
+*.ora
+wallet*/
+
+# OS / Editor temp files
+.DS_Store
+Thumbs.db
+*.tmp
+~$*

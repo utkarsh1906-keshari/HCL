@@ -1,0 +1,302 @@
+{
+  "name": "SemanticModel",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "HR_Attrition",
+        "columns": [
+          {
+            "name": "Age",
+            "dataType": "int64",
+            "sourceColumn": "Age",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Attrition",
+            "dataType": "string",
+            "sourceColumn": "Attrition",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "BusinessTravel",
+            "dataType": "string",
+            "sourceColumn": "BusinessTravel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DailyRate",
+            "dataType": "int64",
+            "sourceColumn": "DailyRate",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Department",
+            "dataType": "string",
+            "sourceColumn": "Department",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "DistanceFromHome",
+            "dataType": "int64",
+            "sourceColumn": "DistanceFromHome",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Education",
+            "dataType": "int64",
+            "sourceColumn": "Education",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "EducationField",
+            "dataType": "string",
+            "sourceColumn": "EducationField",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "EmployeeNumber",
+            "dataType": "int64",
+            "sourceColumn": "EmployeeNumber",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "EnvironmentSatisfaction",
+            "dataType": "int64",
+            "sourceColumn": "EnvironmentSatisfaction",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "Gender",
+            "dataType": "string",
+            "sourceColumn": "Gender",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "HourlyRate",
+            "dataType": "int64",
+            "sourceColumn": "HourlyRate",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "JobInvolvement",
+            "dataType": "int64",
+            "sourceColumn": "JobInvolvement",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "JobLevel",
+            "dataType": "int64",
+            "sourceColumn": "JobLevel",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "JobRole",
+            "dataType": "string",
+            "sourceColumn": "JobRole",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "JobSatisfaction",
+            "dataType": "int64",
+            "sourceColumn": "JobSatisfaction",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "MaritalStatus",
+            "dataType": "string",
+            "sourceColumn": "MaritalStatus",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "MonthlyIncome",
+            "dataType": "int64",
+            "sourceColumn": "MonthlyIncome",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "MonthlyRate",
+            "dataType": "int64",
+            "sourceColumn": "MonthlyRate",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "NumCompaniesWorked",
+            "dataType": "int64",
+            "sourceColumn": "NumCompaniesWorked",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "OverTime",
+            "dataType": "string",
+            "sourceColumn": "OverTime",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "PercentSalaryHike",
+            "dataType": "int64",
+            "sourceColumn": "PercentSalaryHike",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "PerformanceRating",
+            "dataType": "int64",
+            "sourceColumn": "PerformanceRating",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "RelationshipSatisfaction",
+            "dataType": "int64",
+            "sourceColumn": "RelationshipSatisfaction",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "StockOptionLevel",
+            "dataType": "int64",
+            "sourceColumn": "StockOptionLevel",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "TotalWorkingYears",
+            "dataType": "int64",
+            "sourceColumn": "TotalWorkingYears",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "TrainingTimesLastYear",
+            "dataType": "int64",
+            "sourceColumn": "TrainingTimesLastYear",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "WorkLifeBalance",
+            "dataType": "int64",
+            "sourceColumn": "WorkLifeBalance",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "YearsAtCompany",
+            "dataType": "int64",
+            "sourceColumn": "YearsAtCompany",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "YearsInCurrentRole",
+            "dataType": "int64",
+            "sourceColumn": "YearsInCurrentRole",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "YearsSinceLastPromotion",
+            "dataType": "int64",
+            "sourceColumn": "YearsSinceLastPromotion",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "YearsWithCurrManager",
+            "dataType": "int64",
+            "sourceColumn": "YearsWithCurrManager",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "AttritionFlag",
+            "dataType": "int64",
+            "sourceColumn": "AttritionFlag",
+            "summarizeBy": "sum"
+          },
+          {
+            "name": "TenureGroup",
+            "dataType": "string",
+            "sourceColumn": "TenureGroup",
+            "summarizeBy": "none",
+            "sortByColumn": "TenureSortOrder"
+          },
+          {
+            "name": "TenureSortOrder",
+            "dataType": "int64",
+            "sourceColumn": "TenureSortOrder",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SalaryBand",
+            "dataType": "string",
+            "sourceColumn": "SalaryBand",
+            "summarizeBy": "none",
+            "sortByColumn": "SalaryBandSortOrder"
+          },
+          {
+            "name": "SalaryBandSortOrder",
+            "dataType": "int64",
+            "sourceColumn": "SalaryBandSortOrder",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "SalaryOutlierFlag",
+            "dataType": "string",
+            "sourceColumn": "SalaryOutlierFlag",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "HR_Attrition",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(\"c:\\Users\\UTKARSH KESHARI\\OneDrive\\Desktop\\HCL\\Employee-Attrition-Analysis\\data\\cleaned\\hr_employee_attrition_cleaned.csv\"),[Delimiter=\",\", Columns=38, Encoding=65001, QuoteStyle=QuoteStyle.None]),",
+                "    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"Age\", Int64.Type}, {\"Attrition\", type text}, {\"BusinessTravel\", type text}, {\"DailyRate\", Int64.Type}, {\"Department\", type text}, {\"DistanceFromHome\", Int64.Type}, {\"Education\", Int64.Type}, {\"EducationField\", type text}, {\"EmployeeNumber\", Int64.Type}, {\"EnvironmentSatisfaction\", Int64.Type}, {\"Gender\", type text}, {\"HourlyRate\", Int64.Type}, {\"JobInvolvement\", Int64.Type}, {\"JobLevel\", Int64.Type}, {\"JobRole\", type text}, {\"JobSatisfaction\", Int64.Type}, {\"MaritalStatus\", type text}, {\"MonthlyIncome\", Int64.Type}, {\"MonthlyRate\", Int64.Type}, {\"NumCompaniesWorked\", Int64.Type}, {\"OverTime\", type text}, {\"PercentSalaryHike\", Int64.Type}, {\"PerformanceRating\", Int64.Type}, {\"RelationshipSatisfaction\", Int64.Type}, {\"StockOptionLevel\", Int64.Type}, {\"TotalWorkingYears\", Int64.Type}, {\"TrainingTimesLastYear\", Int64.Type}, {\"WorkLifeBalance\", Int64.Type}, {\"YearsAtCompany\", Int64.Type}, {\"YearsInCurrentRole\", Int64.Type}, {\"YearsSinceLastPromotion\", Int64.Type}, {\"YearsWithCurrManager\", Int64.Type}, {\"AttritionFlag\", Int64.Type}, {\"TenureGroup\", type text}, {\"TenureSortOrder\", Int64.Type}, {\"SalaryBand\", type text}, {\"SalaryBandSortOrder\", Int64.Type}, {\"SalaryOutlierFlag\", type text}})",
+                "in",
+                "    #\"Changed Type\""
+              ]
+            }
+          }
+        ],
+        "hierarchies": [
+          {
+            "name": "Department Hierarchy",
+            "levels": [
+              {
+                "name": "Department",
+                "ordinal": 0,
+                "column": "Department"
+              },
+              {
+                "name": "JobRole",
+                "ordinal": 1,
+                "column": "JobRole"
+              }
+            ]
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total Employees",
+            "expression": "COUNTROWS('HR_Attrition')",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Employees Who Left",
+            "expression": "SUM('HR_Attrition'[AttritionFlag])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Employees Retained",
+            "expression": "[Total Employees] - [Employees Who Left]",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Attrition Rate",
+            "expression": "DIVIDE([Employees Who Left], [Total Employees], 0)",
+            "formatString": "0.00%"
+          }
+        ]
+      }
+    ]
+  }
+}

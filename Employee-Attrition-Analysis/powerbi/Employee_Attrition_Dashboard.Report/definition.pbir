@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "datasetReference": {
+    "byPath": {
+      "path": "../Employee_Attrition_Dashboard.SemanticModel"
+    },
+    "byConnection": null
+  }
+}

@@ -1,0 +1,77 @@
+============================================================================
+Project 10: Employee Attrition Analysis
+Oracle FreeSQL Live Execution Verification Output
+Environment: Oracle FreeSQL (Oracle AI Database 26ai, Schema: My Schema)
+Scripts Verified:
+  1. oracle_sql/01_create_tables.sql (5 tables, 4 indexes created)
+  2. oracle_sql/02_load_data.sql (SET DEFINE OFF clean; 22 DIM rows + 1,470 FACT rows committed)
+  3. oracle_sql/03_analysis_queries.sql (All 9 queries verified)
+  4. oracle_sql/04_create_views.sql (All 6 views created and queried)
+============================================================================
+
+--- 03_analysis_queries.sql OUTPUTS ---
+
+Query 1: Overall Employee Count
+TOTAL_EMPLOYEES
+1470
+
+Query 2: Overall Attrition Count
+EMPLOYEES_LEFT | EMPLOYEES_RETAINED
+237            | 1233
+
+Query 3: Overall Attrition Rate (%)
+TOTAL_EMPLOYEES | EMPLOYEES_LEFT | EMPLOYEES_RETAINED | ATTRITION_RATE_PCT
+1470            | 237            | 1233               | 16.12
+
+Query 4: Department-wise Attrition Rate
+DEPARTMENT_NAME        | TOTAL_EMPLOYEES | EMPLOYEES_LEFT | EMPLOYEES_RETAINED | ATTRITION_RATE_PCT
+Sales                  | 446             | 92             | 354                | 20.63
+Human Resources        | 63              | 12             | 51                 | 19.05
+Research & Development | 961             | 133            | 828                | 13.84
+
+Query 4b: Department -> Job Role Drill-Down Attrition Rate
+DEPARTMENT_NAME        | JOB_ROLE_NAME             | TOTAL_EMPLOYEES | EMPLOYEES_LEFT | ATTRITION_RATE_PCT
+Human Resources        | Human Resources           | 52              | 12             | 23.08
+Human Resources        | Manager                   | 11              | 0              | 0
+Research & Development | Laboratory Technician     | 259             | 62             | 23.94
+Research & Development | Research Scientist        | 292             | 47             | 16.1
+Research & Development | Manufacturing Director    | 145             | 10             | 6.9
+Research & Development | Healthcare Representative | 131             | 9              | 6.87
+Research & Development | Manager                   | 54              | 3              | 5.56
+Research & Development | Research Director         | 80              | 2              | 2.5
+Sales                  | Sales Representative      | 83              | 33             | 39.76
+Sales                  | Sales Executive           | 326             | 57             | 17.48
+Sales                  | Manager                   | 37              | 2              | 5.41
+
+Query 5: Tenure-wise Attrition Rate
+TENURE_GROUP | TOTAL_EMPLOYEES | EMPLOYEES_LEFT | EMPLOYEES_RETAINED | ATTRITION_RATE_PCT
+0-2 Years    | 342             | 102            | 240                | 29.82
+3-5 Years    | 434             | 60             | 374                | 13.82
+6-10 Years   | 448             | 55             | 393                | 12.28
+11+ Years    | 246             | 20             | 226                | 8.13
+
+Query 6: Salary-Band-wise Attrition Rate
+SALARY_BAND         | TOTAL_EMPLOYEES | EMPLOYEES_LEFT | EMPLOYEES_RETAINED | ATTRITION_RATE_PCT
+Low (<3,000)        | 395             | 113            | 282                | 28.61
+Mid (3,000-5,999)   | 519             | 66             | 453                | 12.72
+High (6,000-9,999)  | 275             | 33             | 242                | 12
+Executive (10,000+) | 281             | 25             | 256                | 8.9
+
+Query 7: Gender-wise Attrition Breakdown
+GENDER | TOTAL_EMPLOYEES | EMPLOYEES_LEFT | ATTRITION_RATE_PCT
+Male   | 882             | 150            | 17.01
+Female | 588             | 87             | 14.8
+
+Query 8: Salary Outlier Verification (Test Case 2)
+SALARY_OUTLIER_FLAG | EMPLOYEE_COUNT | MIN_INCOME | MAX_INCOME | AVG_JOB_LEVEL
+No                  | 1356           | 1009       | 16555      | 1.85
+Yes                 | 114            | 16595      | 19999      | 4.61
+
+--- 04_create_views.sql VERIFICATION ---
+SELECT VIEW_NAME FROM USER_VIEWS ORDER BY VIEW_NAME; -> 6 rows:
+  1. VW_DEPT_ATTRITION
+  2. VW_DEPT_ROLE_ATTRITION
+  3. VW_EMPLOYEE_ANALYTICS
+  4. VW_OVERALL_ATTRITION_KPI
+  5. VW_SALARY_BAND_ATTRITION
+  6. VW_TENURE_ATTRITION

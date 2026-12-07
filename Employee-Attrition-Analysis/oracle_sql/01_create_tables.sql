@@ -1,0 +1,103 @@
+-- ============================================================================
+-- Project 10: Employee Attrition Analysis
+-- File: 01_create_tables.sql
+-- Purpose: Oracle DDL script to create Star Schema tables (4 Dimensions + 1 Fact)
+-- Compatible with: Oracle Database 12c, 19c, 21c XE, 23ai Free, Oracle Live SQL
+-- ============================================================================
+
+-- Safely drop existing tables in reverse dependency order if re-running script
+BEGIN
+    FOR t IN (
+        SELECT table_name
+        FROM user_tables
+        WHERE table_name IN (
+            'FACT_EMPLOYEE_ATTRITION',
+            'DIM_JOB_ROLE',
+            'DIM_DEPARTMENT',
+            'DIM_TENURE_GROUP',
+            'DIM_SALARY_BAND'
+        )
+    ) LOOP
+        EXECUTE IMMEDIATE 'DROP TABLE ' || t.table_name || ' CASCADE CONSTRAINTS';
+    END LOOP;
+END;
+/
+
+-- 1. Dimension: Department
+CREATE TABLE DIM_DEPARTMENT (
+    DEPARTMENT_ID    NUMBER(4)     CONSTRAINT PK_DIM_DEPARTMENT PRIMARY KEY,
+    DEPARTMENT_NAME  VARCHAR2(50)  NOT NULL CONSTRAINT UQ_DEPT_NAME UNIQUE
+);
+
+-- 2. Dimension: Job Role (supports Department -> Job Role drill-down)
+CREATE TABLE DIM_JOB_ROLE (
+    JOB_ROLE_ID      NUMBER(4)     CONSTRAINT PK_DIM_JOB_ROLE PRIMARY KEY,
+    JOB_ROLE_NAME    VARCHAR2(60)  NOT NULL,
+    DEPARTMENT_ID    NUMBER(4)     NOT NULL,
+    CONSTRAINT FK_ROLE_DEPT FOREIGN KEY (DEPARTMENT_ID)
+        REFERENCES DIM_DEPARTMENT (DEPARTMENT_ID),
+    CONSTRAINT UQ_ROLE_DEPT UNIQUE (JOB_ROLE_NAME, DEPARTMENT_ID)
+);
+
+-- 3. Dimension: Tenure Group (standardized buckets from YearsAtCompany)
+CREATE TABLE DIM_TENURE_GROUP (
+    TENURE_GROUP_ID     NUMBER(4)     CONSTRAINT PK_DIM_TENURE_GROUP PRIMARY KEY,
+    TENURE_GROUP_LABEL  VARCHAR2(30)  NOT NULL CONSTRAINT UQ_TENURE_LABEL UNIQUE,
+    MIN_YEARS           NUMBER(3)     NOT NULL,
+    MAX_YEARS           NUMBER(3)     NOT NULL,
+    SORT_ORDER          NUMBER(2)     NOT NULL
+);
+
+-- 4. Dimension: Salary Band (standardized buckets from MonthlyIncome)
+CREATE TABLE DIM_SALARY_BAND (
+    SALARY_BAND_ID     NUMBER(4)      CONSTRAINT PK_DIM_SALARY_BAND PRIMARY KEY,
+    SALARY_BAND_LABEL  VARCHAR2(30)   NOT NULL CONSTRAINT UQ_SALARY_LABEL UNIQUE,
+    MIN_INCOME         NUMBER(10, 2)  NOT NULL,
+    MAX_INCOME         NUMBER(10, 2)  NOT NULL,
+    SORT_ORDER         NUMBER(2)      NOT NULL
+);
+
+-- 5. Fact Table: Employee Attrition
+CREATE TABLE FACT_EMPLOYEE_ATTRITION (
+    EMPLOYEE_NUMBER             NUMBER(10)     CONSTRAINT PK_FACT_EMPLOYEE PRIMARY KEY,
+    DEPARTMENT_ID               NUMBER(4)      NOT NULL,
+    JOB_ROLE_ID                 NUMBER(4)      NOT NULL,
+    TENURE_GROUP_ID             NUMBER(4)      NOT NULL,
+    SALARY_BAND_ID              NUMBER(4)      NOT NULL,
+    AGE                         NUMBER(3)      NOT NULL,
+    GENDER                      VARCHAR2(15)   NOT NULL,
+    MARITAL_STATUS              VARCHAR2(20)   NOT NULL,
+    EDUCATION                   NUMBER(1)      NOT NULL,
+    EDUCATION_FIELD             VARCHAR2(40)   NOT NULL,
+    JOB_LEVEL                   NUMBER(1)      NOT NULL,
+    BUSINESS_TRAVEL             VARCHAR2(30)   NOT NULL,
+    DISTANCE_FROM_HOME          NUMBER(3)      NOT NULL,
+    OVERTIME                    VARCHAR2(5)    NOT NULL,
+    MONTHLY_INCOME              NUMBER(10, 2)  NOT NULL,
+    PERCENT_SALARY_HIKE         NUMBER(3)      NOT NULL,
+    YEARS_AT_COMPANY            NUMBER(3)      NOT NULL,
+    TOTAL_WORKING_YEARS         NUMBER(3)      NOT NULL,
+    YEARS_IN_CURRENT_ROLE       NUMBER(3)      NOT NULL,
+    YEARS_SINCE_LAST_PROMOTION  NUMBER(3)      NOT NULL,
+    YEARS_WITH_CURR_MANAGER     NUMBER(3)      NOT NULL,
+    JOB_SATISFACTION            NUMBER(1)      NOT NULL,
+    ENVIRONMENT_SATISFACTION    NUMBER(1)      NOT NULL,
+    WORK_LIFE_BALANCE           NUMBER(1)      NOT NULL,
+    PERFORMANCE_RATING          NUMBER(1)      NOT NULL,
+    ATTRITION                   VARCHAR2(5)    NOT NULL,
+    ATTRITION_FLAG              NUMBER(1)      NOT NULL,
+    SALARY_OUTLIER_FLAG         VARCHAR2(5)    NOT NULL,
+    CONSTRAINT FK_FACT_DEPT   FOREIGN KEY (DEPARTMENT_ID)   REFERENCES DIM_DEPARTMENT (DEPARTMENT_ID),
+    CONSTRAINT FK_FACT_ROLE   FOREIGN KEY (JOB_ROLE_ID)     REFERENCES DIM_JOB_ROLE (JOB_ROLE_ID),
+    CONSTRAINT FK_FACT_TENURE FOREIGN KEY (TENURE_GROUP_ID) REFERENCES DIM_TENURE_GROUP (TENURE_GROUP_ID),
+    CONSTRAINT FK_FACT_SALARY FOREIGN KEY (SALARY_BAND_ID)  REFERENCES DIM_SALARY_BAND (SALARY_BAND_ID),
+    CONSTRAINT CHK_ATTRITION  CHECK (ATTRITION IN ('Yes', 'No')),
+    CONSTRAINT CHK_ATTR_FLAG  CHECK (ATTRITION_FLAG IN (0, 1)),
+    CONSTRAINT CHK_OUTLIER    CHECK (SALARY_OUTLIER_FLAG IN ('Yes', 'No'))
+);
+
+-- Helpful indexes on foreign keys and slice columns
+CREATE INDEX IDX_FACT_DEPT   ON FACT_EMPLOYEE_ATTRITION (DEPARTMENT_ID);
+CREATE INDEX IDX_FACT_GENDER ON FACT_EMPLOYEE_ATTRITION (GENDER);
+CREATE INDEX IDX_FACT_TENURE ON FACT_EMPLOYEE_ATTRITION (TENURE_GROUP_ID);
+CREATE INDEX IDX_FACT_SALARY ON FACT_EMPLOYEE_ATTRITION (SALARY_BAND_ID);

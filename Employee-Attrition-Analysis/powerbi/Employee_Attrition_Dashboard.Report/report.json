@@ -1,0 +1,138 @@
+{
+  "config": "{\"version\": \"5.59\", \"themeCollection\": {\"baseTheme\": {\"name\": \"CY24SU10\", \"version\": \"5.59\", \"type\": 2}}, \"activeSectionIndex\": 0, \"defaultDrillFilterOtherVisuals\": true}",
+  "layoutOptimization": 0,
+  "sections": [
+    {
+      "id": 0,
+      "name": "ReportSection",
+      "displayName": "HR Attrition Overview",
+      "width": 1280,
+      "height": 720,
+      "displayOption": 1,
+      "filters": "[]",
+      "config": "{\"objects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#F4F6F9'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}]}}",
+      "visualContainers": [
+        {
+          "x": 16,
+          "y": 10,
+          "z": 0,
+          "width": 1248,
+          "height": 46,
+          "config": "{\"name\": \"title_banner\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 10, \"z\": 0, \"width\": 1248, \"height\": 46, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"textbox\", \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Employee Attrition Analysis \\u2014 HR Analytics Dashboard\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"18pt\", \"color\": \"#1F4E78\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E2E8F0'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}",
+          "filters": "[]",
+          "tabOrder": 0
+        },
+        {
+          "x": 16,
+          "y": 68,
+          "z": 1,
+          "width": 230,
+          "height": 165,
+          "config": "{\"name\": \"slicer_dept\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 68, \"z\": 1, \"width\": 230, \"height\": 165, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"HR_Attrition.Department\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"h\", \"Entity\": \"HR_Attrition\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"h\"}}, \"Property\": \"Department\"}, \"Name\": \"HR_Attrition.Department\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Basic'\"}}}}}], \"general\": [{\"properties\": {\"orientation\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E2E8F0'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Filter by Department'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#1F4E78'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]",
+          "tabOrder": 1
+        },
+        {
+          "x": 16,
+          "y": 245,
+          "z": 2,
+          "width": 230,
+          "height": 125,
+          "config": "{\"name\": \"slicer_gender\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 245, \"z\": 2, \"width\": 230, \"height\": 125, \"tabOrder\": 2}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"HR_Attrition.Gender\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"h\", \"Entity\": \"HR_Attrition\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"h\"}}, \"Property\": \"Gender\"}, \"Name\": \"HR_Attrition.Gender\"}]}, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Basic'\"}}}}}], \"general\": [{\"properties\": {\"orientation\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E2E8F0'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Filter by Gender'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#1F4E78'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]",
+          "tabOrder": 2
+        },
+        {
+          "x": 16,
+          "y": 382,
+          "z": 3,
+          "width": 230,
+          "height": 322,
+          "config": "{\"name\": \"kpi_notes\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 16, \"y\": 382, \"z\": 3, \"width\": 230, \"height\": 322, \"tabOrder\": 3}}], \"singleVisual\": {\"visualType\": \"textbox\", \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"KPI Definition\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"11pt\", \"color\": \"#1F4E78\"}}]}, {\"textRuns\": [{\"value\": \"Attrition Rate = (Employees Who Left / Total Employees) x 100\", \"textStyle\": {\"fontSize\": \"9.5pt\", \"color\": \"#2D3748\"}}]}, {\"textRuns\": [{\"value\": \" \", \"textStyle\": {\"fontSize\": \"8pt\"}}]}, {\"textRuns\": [{\"value\": \"Drill-Down Guide\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"11pt\", \"color\": \"#1F4E78\"}}]}, {\"textRuns\": [{\"value\": \"Use the Drill-Down arrows on the Department chart to inspect Job Roles inside each Department.\", \"textStyle\": {\"fontSize\": \"9.5pt\", \"color\": \"#2D3748\"}}]}, {\"textRuns\": [{\"value\": \" \", \"textStyle\": {\"fontSize\": \"8pt\"}}]}, {\"textRuns\": [{\"value\": \"Source: IBM HR Dataset (1,470 rows)\", \"textStyle\": {\"fontSize\": \"9pt\", \"color\": \"#4A5568\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E2E8F0'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}",
+          "filters": "[]",
+          "tabOrder": 3
+        },
+        {
+          "x": 260,
+          "y": 68,
+          "z": 4,
+          "width": 240,
+          "height": 92,
+          "config": "{\"name\": \"kpi_total\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 260, \"y\": 68, \"z\": 4, \"width\": 240, \"height\": 92, \"tabOrder\": 4}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"HR_Attrition.Total Employees\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"h\", \"Entity\": \"HR_Attrition\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"h\"}}, \"Property\": \"Total Employees\"}, \"Name\": \"HR_Attrition.Total Employees\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#1F4E78'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"24D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#4A5568'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E2E8F0'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}",
+          "filters": "[]",
+          "tabOrder": 4
+        },
+        {
+          "x": 514,
+          "y": 68,
+          "z": 5,
+          "width": 240,
+          "height": 92,
+          "config": "{\"name\": \"kpi_left\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 514, \"y\": 68, \"z\": 5, \"width\": 240, \"height\": 92, \"tabOrder\": 5}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"HR_Attrition.Employees Who Left\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"h\", \"Entity\": \"HR_Attrition\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"h\"}}, \"Property\": \"Employees Who Left\"}, \"Name\": \"HR_Attrition.Employees Who Left\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#C0392B'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"24D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#4A5568'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E2E8F0'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}",
+          "filters": "[]",
+          "tabOrder": 5
+        },
+        {
+          "x": 768,
+          "y": 68,
+          "z": 6,
+          "width": 240,
+          "height": 92,
+          "config": "{\"name\": \"kpi_retained\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 768, \"y\": 68, \"z\": 6, \"width\": 240, \"height\": 92, \"tabOrder\": 6}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"HR_Attrition.Employees Retained\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"h\", \"Entity\": \"HR_Attrition\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"h\"}}, \"Property\": \"Employees Retained\"}, \"Name\": \"HR_Attrition.Employees Retained\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#2E6F95'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"24D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#4A5568'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E2E8F0'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}",
+          "filters": "[]",
+          "tabOrder": 6
+        },
+        {
+          "x": 1022,
+          "y": 68,
+          "z": 7,
+          "width": 242,
+          "height": 92,
+          "config": "{\"name\": \"kpi_rate\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1022, \"y\": 68, \"z\": 7, \"width\": 242, \"height\": 92, \"tabOrder\": 7}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"HR_Attrition.Attrition Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"h\", \"Entity\": \"HR_Attrition\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"h\"}}, \"Property\": \"Attrition Rate\"}, \"Name\": \"HR_Attrition.Attrition Rate\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#C0392B'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"24D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#4A5568'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"10D\"}}}}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E2E8F0'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}}}",
+          "filters": "[]",
+          "tabOrder": 7
+        },
+        {
+          "x": 260,
+          "y": 174,
+          "z": 8,
+          "width": 494,
+          "height": 258,
+          "config": "{\"name\": \"chart_dept_drill\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 260, \"y\": 174, \"z\": 8, \"width\": 494, \"height\": 258, \"tabOrder\": 8}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"HR_Attrition.Department\", \"active\": true}], \"Y\": [{\"queryRef\": \"HR_Attrition.Attrition Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"h\", \"Entity\": \"HR_Attrition\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"h\"}}, \"Property\": \"Department\"}, \"Name\": \"HR_Attrition.Department\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"h\"}}, \"Property\": \"Attrition Rate\"}, \"Name\": \"HR_Attrition.Attrition Rate\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"h\"}}, \"Property\": \"Attrition Rate\"}}}]}, \"objects\": {\"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"dataPoint\": [{\"properties\": {\"fill\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#C0392B'\"}}}}}}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E2E8F0'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Department-wise Attrition Rate (Drill-Down to Job Role)'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#1F4E78'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]",
+          "tabOrder": 8
+        },
+        {
+          "x": 770,
+          "y": 174,
+          "z": 9,
+          "width": 494,
+          "height": 258,
+          "config": "{\"name\": \"chart_tenure\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 770, \"y\": 174, \"z\": 9, \"width\": 494, \"height\": 258, \"tabOrder\": 9}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"HR_Attrition.TenureGroup\", \"active\": true}], \"Y\": [{\"queryRef\": \"HR_Attrition.Attrition Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"h\", \"Entity\": \"HR_Attrition\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"h\"}}, \"Property\": \"TenureGroup\"}, \"Name\": \"HR_Attrition.TenureGroup\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"h\"}}, \"Property\": \"Attrition Rate\"}, \"Name\": \"HR_Attrition.Attrition Rate\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"dataPoint\": [{\"properties\": {\"fill\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#2E6F95'\"}}}}}}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E2E8F0'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Tenure-wise Attrition Rate (Years at Company)'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#1F4E78'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]",
+          "tabOrder": 9
+        },
+        {
+          "x": 260,
+          "y": 446,
+          "z": 10,
+          "width": 434,
+          "height": 258,
+          "config": "{\"name\": \"chart_salary\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 260, \"y\": 446, \"z\": 10, \"width\": 434, \"height\": 258, \"tabOrder\": 10}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Category\": [{\"queryRef\": \"HR_Attrition.SalaryBand\", \"active\": true}], \"Y\": [{\"queryRef\": \"HR_Attrition.Attrition Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"h\", \"Entity\": \"HR_Attrition\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"h\"}}, \"Property\": \"SalaryBand\"}, \"Name\": \"HR_Attrition.SalaryBand\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"h\"}}, \"Property\": \"Attrition Rate\"}, \"Name\": \"HR_Attrition.Attrition Rate\"}]}, \"objects\": {\"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}], \"dataPoint\": [{\"properties\": {\"fill\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#1F4E78'\"}}}}}}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E2E8F0'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Salary-Band-wise Attrition Rate (Monthly Income)'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#1F4E78'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]",
+          "tabOrder": 10
+        },
+        {
+          "x": 710,
+          "y": 446,
+          "z": 11,
+          "width": 554,
+          "height": 258,
+          "config": "{\"name\": \"matrix_dept_role\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 710, \"y\": 446, \"z\": 11, \"width\": 554, \"height\": 258, \"tabOrder\": 11}}], \"singleVisual\": {\"visualType\": \"pivotTable\", \"drillFilterOtherVisuals\": true, \"projections\": {\"Rows\": [{\"queryRef\": \"HR_Attrition.Department\", \"active\": true}, {\"queryRef\": \"HR_Attrition.JobRole\", \"active\": true}], \"Values\": [{\"queryRef\": \"HR_Attrition.Total Employees\"}, {\"queryRef\": \"HR_Attrition.Employees Who Left\"}, {\"queryRef\": \"HR_Attrition.Attrition Rate\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"h\", \"Entity\": \"HR_Attrition\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"h\"}}, \"Property\": \"Department\"}, \"Name\": \"HR_Attrition.Department\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"h\"}}, \"Property\": \"JobRole\"}, \"Name\": \"HR_Attrition.JobRole\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"h\"}}, \"Property\": \"Total Employees\"}, \"Name\": \"HR_Attrition.Total Employees\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"h\"}}, \"Property\": \"Employees Who Left\"}, \"Name\": \"HR_Attrition.Employees Who Left\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"h\"}}, \"Property\": \"Attrition Rate\"}, \"Name\": \"HR_Attrition.Attrition Rate\"}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E2E8F0'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Department & Job Role Breakdown (Expandable Matrix)'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#1F4E78'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"11D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]",
+          "tabOrder": 11
+        }
+      ]
+    }
+  ]
+}
